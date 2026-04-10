@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>qr code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrapper">
+        <form action="">
+            <h1>QR CODE</h1>
+            <div class="input-box">
+                <input type="text" id="course"
+                placeholder="Course Code"
+                required>
+            </div>
+            <div class="input-box">
+                <input type="text" id="date"
+                placeholder="Date" required>
+            </div>
+
+            <button type="button"class="btn"  onclick="generateqrcode()">GENERATE QR CODE</button>
+
+            <button type="button"class="btn"  onclick="endsession()">END SESSION</button>
+            
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scan QR</title>
+<style>
+    h1 {
+        /*margin-bottom: 20px;*/
+        text-align: center;
+    }
+    body {
+        font-family: Arial;
+        padding: 20px;
+        background-color: rgb(229, 223, 216);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+        background: white;
+    }
+    th, td {
+        padding: 10px;
+        border: 1px solid black;
+        text-align: center;
+    }
+    th {
+        background: #333;
+        color: white;
+    }
+
+    /* Responsive*/ 
+    @media (max-width: 768px) {
+        table {
+            font-size: 12px;
+        }
+    }
+    
+</style>
+</head>
+<body>
+    <h1>My Attendance</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>S/N</th>
+                <th>Course</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="attendanceBody">
+            <!--JS will insert data here-->
+        </tbody>
+    </table>
+<script src=""></script>
+</body>
+</html>
